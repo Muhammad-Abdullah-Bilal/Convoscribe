@@ -1,0 +1,11 @@
+streamlit
+pydub
+openai-whisper
+transformers
+python-docx
+spacy
+torch
+torchvision
+nltk
+sentencepiece
+protobuf
